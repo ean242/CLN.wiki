@@ -1,4 +1,4 @@
-# Affects of Computer Literacy
+# [Benefits of Computer LIteracy](https://www.jyfs.org/what-is-computer-literacy/)
 
 ## [Day to Day Life](https://exploringyourmind.com/the-importance-of-digital-literacy-in-todays-world/)
 There have many many times when I've encountered a problem and was able to solve it myself because I am relatively literate with computers. An example of this is that I've never had my personal information stolen. Many people struggle with social engineering, phishing, or just having weak passwords. Because I am technologically literate, I know what things are safe to have publicly and not, I know how to store passwords in a way that is essentially bullet proof. On top of that, my devices are encrypted at the bios level so that even if they are stolen, they will be virtually useless.  
