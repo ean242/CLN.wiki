@@ -1,7 +1,7 @@
 # Start Reading <3 ----->
 
 ## Notes
-The formatting of this should look mostly like a programming project wiki.
+The formatting of this should look mostly like a programming project wiki. (Here's an example)[https://wiki.gentoo.org/wiki/Handbook:AMD64] of one that I frequent often, of course I can't format it quite like that due to the limitations of git but the body of the wiki should be similar.
 
 The background tab has a lot of information that may be relevant, but it's also a lot of history about me, so I could cut some of it out. I figured I'd leave it on the page but remove the parts that I never end up referencing.
 
