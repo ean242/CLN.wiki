@@ -1,0 +1,8 @@
+## How it began
+I remember being in Kindergarten using the [original iMac](https://en.wikipedia.org/wiki/IMac_G3) at school for certain assignments. I would come home and try to understand why my mom's old dell laptop I would play Minecraft on looked and functioned differently. I remember spending hours some days searching the internet trying to find out "how to turn a PC into a Mac". At this time, I didn't really understand much about computers, I could download and run programs, but I lacked the fundamental understanding of what an operating system was. How installing programs actually worked, and had virtually no understanding of hardware components.  
+
+My older brother, as well as my dad were relatively proficient with computers. My older brother had developed a love for programming and computers when he was about six years old, and my dad used to play games on computers back when [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) was brand new back in the 80's.  
+
+This was extremely important for me because, as you can imagine, a first grader who spends all days downloading programs and following YouTube tutorials on how to turn his Windows computer into an Apple Mac is bound to break a computer with viruses at least a few times. And I did many times, and each time, one of them would have to come to the rescue to format my computer so I could try again.  
+
+This interest never really left me, through YouTube videos, and of course talking with my dad and brother who are both also interested in computer, I picked up some knowledge here and there. It was only when I started playing games on my computer that I realized my passion.
