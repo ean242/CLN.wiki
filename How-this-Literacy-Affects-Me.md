@@ -1,6 +1,6 @@
 # Affects of Computer Literacy
 
-## Day to Day Life
+## [Day to Day Life](https://exploringyourmind.com/the-importance-of-digital-literacy-in-todays-world/)
 There have many many times when I've encountered a problem and was able to solve it myself because I am relatively literate with computers. An example of this is that I've never had my personal information stolen. Many people struggle with social engineering, phishing, or just having weak passwords. Because I am technologically literate, I know what things are safe to have publicly and not, I know how to store passwords in a way that is essentially bullet proof. On top of that, my devices are encrypted at the bios level so that even if they are stolen, they will be virtually useless.  
 
 I also use tech in all of my workflows. Because I have integrated computers into my workflow, I use a calendar that syncs to canvas to keep track of assignments. I also have calendars for different events. For example, I am running the philanthropy event for my fraternity, and to help optimize workflow, I have created both a Google Drive and Google Calendar that I share with my collaborators to keep everyone on track and in the know. This type of workflow ensures that as long as I have an internet connection, I have a globally universal calendar I can read from and add to when needed.
@@ -10,3 +10,7 @@ It is all too common to see people that are less tech savvy purchasing things li
 
 ## Problem Solving
 The time I have spent debugging computer hardware and software has taught me problem solving skills that are applicable everywhere. The way that most computer software works is that a program (usually initialized by the end user), will call a library (a middle man program) to perform a function at the kernel level. When debugging you can determine which part is failing by isolating one, for example, if I think the library is the issue, I could try using the library in another program. If I think the kernel is the issue, I can try using an alternative kernel. This line of thinking applies to fixing and working with cars as well. If my car doesn't start when I turn the key, the first thing I can check is the starter. If the starter and engine both work, I can assume the problem is either electrical or with the key/ignition switch. From there you can isolate the problem further. This line of thinking can apply even to biomed as well which is my field of study. If someone is experiencing pain in their wrist but only when moving certain fingers, I can potentially determine what the injury may be just by knowing what pieces are involved in the system.
+
+
+## Collaboration
+I've developed great teamwork skills through the many collaborations I've been a part of as a result of this hobby and literacy. An example of this is that I maintain a program in the official Gentoo Guru repository. This means that I have to work with both the developers of the program, and the developers of the operating system in order to keep a program up to date and secure
